@@ -1,0 +1,79 @@
+﻿:root {
+    --primary: #00d2ff;
+    --secondary: #9d50bb;
+    --dark: #050508;
+    --card-bg: rgba(255, 255, 255, 0.03);
+    --border: rgba(255, 255, 255, 0.08);
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { background: var(--dark); color: #fff; font-family: 'Poppins', sans-serif; overflow-x: hidden; }
+
+/* Preloader */
+#preloader { position: fixed; width: 100%; height: 100vh; background: #000; z-index: 10000; display: flex; flex-direction: column; justify-content: center; align-items: center; }
+.loader { width: 50px; height: 50px; border: 3px solid var(--primary); border-top-color: transparent; border-radius: 50%; animation: spin 1s linear infinite; }
+@keyframes spin { to { transform: rotate(360deg); } }
+
+canvas { position: fixed; top: 0; left: 0; z-index: -1; }
+
+.container { max-width: 1200px; margin: 0 auto; padding: 0 30px; }
+.section { padding: 120px 0; }
+
+/* Navigation */
+.glass-nav { position: fixed; width: 100%; padding: 25px 10%; display: flex; justify-content: space-between; align-items: center; z-index: 1000; background: rgba(0,0,0,0.4); backdrop-filter: blur(15px); border-bottom: 1px solid var(--border); }
+.logo { font-size: 1.8rem; font-weight: 700; color: #fff; }
+.logo span { color: var(--primary); }
+.nav-links { display: flex; gap: 40px; list-style: none; }
+.nav-links a { text-decoration: none; color: #fff; font-weight: 500; transition: 0.3s; }
+.nav-links a:hover { color: var(--primary); text-shadow: 0 0 10px var(--primary); }
+
+/* Hero Section */
+.hero { height: 100vh; display: flex; align-items: center; justify-content: center; text-align: center; }
+.hero h1 { font-size: 5.5rem; font-weight: 800; background: linear-gradient(to right, #fff, var(--primary)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; margin: 10px 0; }
+.hero h3 { letter-spacing: 5px; color: var(--primary); font-size: 1.1rem; }
+
+/* Cards & Grid */
+.glass-card { background: var(--card-bg); backdrop-filter: blur(12px); border: 1px solid var(--border); border-radius: 24px; padding: 40px; transition: 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275); }
+.glass-card:hover { transform: translateY(-10px) scale(1.02); border-color: var(--primary); box-shadow: 0 20px 40px rgba(0,0,0,0.4); }
+
+.about-wrapper { display: grid; grid-template-columns: 1fr 1.5fr; gap: 40px; align-items: center; }
+.about-image img { width: 100%; border-radius: 20px; filter: grayscale(20%); transition: 0.5s; }
+.about-image:hover img { filter: grayscale(0%); }
+
+.skills-container { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
+.icon-gradient { font-size: 3rem; background: linear-gradient(45deg, var(--primary), var(--secondary)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; margin-bottom: 20px; }
+
+/* AI Assistant */
+#ai-assistant { position: fixed; bottom: 40px; right: 40px; z-index: 1001; }
+.chat-toggle { width: 65px; height: 65px; background: var(--primary); border-radius: 50%; display: flex; align-items: center; justify-content: center; cursor: pointer; box-shadow: 0 0 30px rgba(0,210,255,0.4); }
+.chat-window { position: absolute; bottom: 80px; right: 0; width: 350px; height: 450px; display: none; flex-direction: column; overflow: hidden; }
+.chat-window.active { display: flex; }
+.chat-header { padding: 15px 20px; background: rgba(255,255,255,0.05); display: flex; justify-content: space-between; border-bottom: 1px solid var(--border); }
+.chat-body { flex: 1; padding: 20px; overflow-y: auto; display: flex; flex-direction: column; gap: 15px; }
+.chat-input { padding: 15px; display: flex; gap: 10px; background: rgba(0,0,0,0.2); }
+.chat-input input { flex: 1; background: transparent; border: none; color: #fff; outline: none; }
+
+/* Cinematic Mouse Glow */
+#mouse-glow {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 400px;
+    height: 400px;
+    background: radial-gradient(circle, rgba(0, 210, 255, 0.15) 0%, transparent 70%);
+    border-radius: 50%;
+    pointer-events: none;
+    z-index: 1;
+    transform: translate(-50%, -50%);
+    transition: width 0.3s, height 0.3s;
+    mix-blend-mode: screen;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 10;
+}
+
+.gsap-reveal-name {
+    text-shadow: 0 0 20px rgba(0, 210, 255, 0.5);
+}

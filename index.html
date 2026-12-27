@@ -1,0 +1,112 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Raunak Vishwakarma | Portfolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Ubuntu:wght@400;500;700&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script></head>
+<body><div id="mouse-glow"></div>
+    <div id="preloader">
+        <div class="loader"></div>
+        <p>SYNCHRONIZING SYSTEM...</p><button id="manual-enter" style="margin-top:20px; padding:10px 20px; background:transparent; color:#00d2ff; border:1px solid #00d2ff; cursor:pointer; border-radius:5px;">Enter Manually</button>
+    </div>
+
+    <canvas id="hero-canvas"></canvas>
+
+    <nav class="glass-nav">
+        <div class="logo">RAUNAK<span>.</span></div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="menu-toggle"><i class="fas fa-bars"></i></div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h3 class="gsap-reveal">WELCOME TO MY UNIVERSE</h3>
+            <h1 class="gsap-reveal-name">RAUNAK VISHWAKARMA</h1>
+            <h2 class="gsap-reveal">ASPIRING <span class="typing-text">AI ENGINEER</span></h2>
+            <div class="hero-btns gsap-reveal">
+                <a href="#projects" class="btn primary">View Projects</a>
+                <a href="#contact" class="btn secondary">Get In Touch</a>
+            </div>
+        </div>
+        <div class="scroll-down">
+            <div class="mouse"></div>
+        </div>
+    </section>
+
+    <section id="about" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="title">About Me</h2>
+                <p>Decoding complexity, building intelligence.</p>
+            </div>
+            <div class="about-wrapper">
+                <div class="about-image glass-card">
+                    <img src="img/profile.jpg" alt="Raunak">
+                </div>
+                <div class="about-info glass-card">
+                    <h3>Who am I?</h3>
+                    <p>I am a Computer Science student at Mumbai University with a deep fascination for Artificial Intelligence. My journey is defined by a relentless pursuit of knowledge in Machine Learning and Software Development.</p>
+                    <div class="stats">
+                        <div class="stat-item"><h4>Education</h4><p>SYBSc CS</p></div>
+                        <div class="stat-item"><h4>Focus</h4><p>AI & ML</p></div>
+                        <div class="stat-item"><h4>Location</h4><p>Mumbai, IN</p></div>
+                    </div>
+                    <a href="img/Raunak_Resume.pdf" class="btn primary" download>Download Resume</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="section bg-alt">
+        <div class="container">
+            <h2 class="title center">Technical Arsenal</h2>
+            <div class="skills-container">
+                <div class="skill-group glass-card">
+                    <i class="fas fa-brain icon-gradient"></i>
+                    <h3>AI & ML</h3>
+                    <p>Machine Learning, NLP, Generative AI, LLMs, Scikit-learn, Pandas, NumPy.</p>
+                </div>
+                <div class="skill-group glass-card">
+                    <i class="fas fa-code icon-gradient"></i>
+                    <h3>Programming</h3>
+                    <p>Python (Advanced), SQL, Data Structures & Algorithms, Java (Learning).</p>
+                </div>
+                <div class="skill-group glass-card">
+                    <i class="fas fa-tools icon-gradient"></i>
+                    <h3>Tools</h3>
+                    <p>Git, GitHub, VS Code, Google Colab, Streamlit, OpenRouter API.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div id="ai-assistant">
+        <div class="chat-toggle"><i class="fas fa-robot"></i></div>
+        <div class="chat-window glass-card">
+            <div class="chat-header"><span>RV-Assistant</span><i class="fas fa-times" id="close-chat"></i></div>
+            <div class="chat-body"></div>
+            <div class="chat-input">
+                <input type="text" placeholder="Ask about my skills...">
+                <button><i class="fas fa-paper-plane"></i></button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+
